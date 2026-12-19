@@ -1,0 +1,12 @@
+请为以下知识点生成 {count} 道练习题：{topic}
+
+输出一个 JSON 对象，必须包含 "questions" 字段，值为数组。
+每道题必须包含：
+- "id": 字符串，如 "q1"
+- "type": "choice" 或 "judge" 或 "fill"
+- "question": 题干
+- "options": 仅 choice 题需要，四个选项数组
+- "answer": 正确答案
+- "explanation": 解析，一两句话
+
+只输出 JSON，不要 markdown 代码块，不要多余文字。

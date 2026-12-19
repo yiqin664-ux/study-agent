@@ -1,0 +1,8 @@
+用户第 {day} 天测验正确率 {accuracy}，薄弱知识点：{weak_topics}。
+原剩余计划：{remaining}
+
+请调整剩余计划，加强薄弱知识点。
+严格要求：调整后的计划天数必须与「原剩余计划」的天数完全一致，不得新增或删除天数。
+保持每天的 day 编号与原剩余计划对应。
+输出 JSON 对象，包含字段 "plan"，格式同原计划（含 day、topic、resource、intro）。
+只输出 JSON，不要 markdown 代码块，不要多余文字。
